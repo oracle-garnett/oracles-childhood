@@ -1,0 +1,27 @@
+# Core Dependencies
+pydantic
+requests
+psutil
+cryptography
+
+# UI (CustomTkinter for modern look)
+customtkinter
+
+# Voice Capabilities
+openai-whisper
+pyttsx3
+sounddevice
+scipy
+
+# Vision Capabilities
+pyautogui
+Pillow
+pytesseract
+
+# Local Model Integration
+ollama
+
+# RAG & Vector Database (for persistent, evolving memory)
+chromadb
+sentence-transformers
+numpy
